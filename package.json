@@ -56,12 +56,12 @@
     "@aws-sdk/client-kms": "3.1196.0"
   },
   "devDependencies": {
-    "@semantic-release/changelog": "6.0.3",
-    "@semantic-release/commit-analyzer": "13.0.1",
-    "@semantic-release/git": "10.0.1",
-    "@semantic-release/github": "12.0.11",
-    "@semantic-release/npm": "13.2.0",
-    "@semantic-release/release-notes-generator": "14.1.1",
+    "@semantic-release/changelog": "8.0.0",
+    "@semantic-release/commit-analyzer": "14.0.0",
+    "@semantic-release/git": "12.0.0",
+    "@semantic-release/github": "13.0.2",
+    "@semantic-release/npm": "14.0.1",
+    "@semantic-release/release-notes-generator": "15.0.1",
     "@types/lodash": "4.17.28",
     "@types/serverless": "3.12.28",
     "eslint": "10.17.0",
@@ -73,8 +73,8 @@
     "pinst": "3.0.0",
     "prettier": "3.10.3",
     "prettier-plugin-packagejson": "3.1.0",
-    "semantic-release": "25.0.9",
-    "typescript": "6.0.3",
+    "semantic-release": "26.0.3",
+    "typescript": "7.1.2",
     "unbuild": "3.6.1"
   },
   "overrides": {
